@@ -4,6 +4,13 @@
 
 Waygo lets a rider reserve a seat, carry a digital ticket and recover it after losing a screenshot. A route pass covers a full day or 30 consecutive days. The sample network uses Bengaluru place names. All routes, times, fares and seats are simulated. There is no payment or authority to travel.
 
+
+## Demo preview
+
+![Waygo simulated bus search and pass booking interface](docs/demo.jpg)
+
+Download or clone this repository and open `START_HERE.html` locally to try the offline demo. The screenshot shows sample data, not a live production service.
+
 ## Try it first
 
 Extract the ZIP, then open **START_HERE.html** in a recent Chrome or Edge window. The offline demo needs no Python, Node.js or internet. Use a normal browser profile that permits local storage. Changing the file location, clearing site data or changing browsers may make the local wallet unavailable.
